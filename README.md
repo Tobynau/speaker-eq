@@ -1,6 +1,8 @@
 # Framework Laptop 13 speaker EQ
 
-PipeWire EQ for the Framework Laptop 13 (80 dB speakers). Based on [Philonmetal's preset](https://community.frame.work/t/speakers-sound-quality/1078/66) and re-tuned from iPhone measurements.
+PipeWire EQ for the Framework Laptop 13 (80 dB speakers). Based on [Philonmetal's preset](https://community.frame.work/t/speakers-sound-quality/1078/66) and re-tuned from measurements.
+
+*Measured with an iPhone 17 Pro (lossless Voice Memos) at roughly head position, on one AMD laptop. Your results may vary.*
 
 ![Before and after](fw13-before-after.png)
 
